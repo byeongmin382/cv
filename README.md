@@ -15,14 +15,12 @@ The templates require the following LaTeX packages:
 - `titlesec` - For section formatting
 - `xcolor` - For custom colors
 
-Make sure you have a complete TeX distribution (TeX Live, MiKTeX, or MacTeX) with XeLaTeX support installed.
-
 ## Required Fonts
 
 The templates use the following fonts:
 - **IBM Plex Serif** - Main document font (English text)
-- **Source Han Serif KR** - Korean text font
+- **IBM Plex Sans KR** - Main document font (Korean text)
 
 These fonts need to be installed on your system for proper rendering. You can download them from:
 - IBM Plex: https://github.com/IBM/plex
-- Source Han Serif: https://github.com/adobe-fonts/source-han-serif
+- Homebrew: `brew install font-ibm-plex-sans-kr`
